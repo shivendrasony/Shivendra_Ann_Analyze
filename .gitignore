@@ -1,0 +1,5 @@
+.venv/
+churn_project/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
