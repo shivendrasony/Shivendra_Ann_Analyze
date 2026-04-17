@@ -47,7 +47,7 @@ The model is trained on customer data and uses:
 Clone the repository:
 
 ```
-git clone https://github.com/Abhi-Sh4rma/Abhi_Ann_Analyze.git
+git clone https://github.com/shivendrasony/Shivendra_Ann_Analyze
 cd Abhi_Ann_Analyze
 ```
 
@@ -81,7 +81,7 @@ streamlit run app.py
 
 This app is deployed using **Streamlit Community Cloud**
 
-👉 Live App: https://abhi-sh4rma-ann-analyze.streamlit.app/
+👉 Live Demo: https://shiv-ann-analyze.streamlit.app
 
 ---
 
@@ -94,15 +94,3 @@ This app is deployed using **Streamlit Community Cloud**
   * < 50% → Low Risk
 * Make sure artifacts exist before running the app
 
----
-
-## 👨‍💻 Author
-
-**Abhishek Sharma**
-Aspiring Cybersecurity & AI Enthusiast 🔐🤖
-
----
-
-## ⭐ Support
-
-If you like this project, give it a ⭐ on GitHub!
